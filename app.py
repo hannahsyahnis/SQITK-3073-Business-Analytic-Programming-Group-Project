@@ -1,13 +1,15 @@
 """Main file of the dashboard. Run: python -m streamlit run app.py"""
 import streamlit as st
 from src.dashboard_utils import DB_FILE, sidebar_filters
+from src.ensure_db import ensure_db
 
 st.set_page_config(page_title="Sales Performance Dashboard", layout="wide")
+
+ensure_db()
 
 if not DB_FILE.exists():
     st.error("database/retail.db not found. Run the Phase 4 script first.")
     st.stop()
-
 page = st.navigation([
     st.Page("pages/1_executive_overview.py", title="Executive Overview", default=True),
     st.Page("pages/2_sales_analysis.py", title="Sales Analysis"),
