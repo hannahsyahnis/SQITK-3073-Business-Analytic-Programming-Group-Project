@@ -1,0 +1,32 @@
+test,result,detail
+Database has all required tables,PASS,missing: []
+SQLite integrity check,PASS,
+No foreign key errors,PASS,
+Transactions row count,PASS,
+No duplicate transaction IDs,PASS,
+Gross sales matches SQL,PASS,"19,700,954.44"
+Net sales matches SQL,PASS,"18,981,261.50"
+Orders match SQL,PASS,"39,516"
+Net = Gross + Cancellations,PASS,
+Average order value = Gross / Orders,PASS,498.56
+Gross sales equals Phase 3 result,PASS,
+Country filter (France) matches SQL,PASS,"293,626.34"
+Sum of all countries equals total net sales,PASS,
+Chronological split (test after training),PASS,
+Future forecast starts after the last actual week,PASS,
+Test period is 13 weeks,PASS,
+Selected model has the lowest validation MAE,PASS,Seasonal Naive
+Stored test MAE matches recalculation,PASS,"42,930.57"
+Selected model beats the Naive baseline,PASS,"42,931 vs 135,273"
+Exchange rates cover the dataset period,PASS,2009-12-01 to 2011-12-09
+Exchange rates are positive,PASS,
+File exists: requirements.txt,PASS,
+File exists: README.md,PASS,
+File exists: app.py,PASS,
+File exists: pages/1_executive_overview.py,PASS,
+File exists: pages/2_sales_analysis.py,PASS,
+File exists: pages/3_product_analysis.py,PASS,
+File exists: pages/4_customer_analysis.py,PASS,
+File exists: pages/5_country_analysis.py,PASS,
+File exists: pages/6_sales_forecasting.py,PASS,
+File exists: pages/7_data_quality_insights.py,PASS,

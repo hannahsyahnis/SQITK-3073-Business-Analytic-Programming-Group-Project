@@ -1,0 +1,9 @@
+pandas>=3.0.6
+numpy
+openpyxl
+streamlit>=1.66.1
+plotly
+scikit-learn
+statsmodels
+requests
+matplotlib

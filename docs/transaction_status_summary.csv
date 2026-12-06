@@ -1,0 +1,10 @@
+transaction_status,item_type,rows,value_gbp
+Accounting Adjustment,Non-Product,6,-147614.08
+Cancellation/Return,Non-Product,1191,-745610.72
+Cancellation/Return,Product,17974,-719692.94
+Sale,Non-Product,4565,821725.4
+Sale,Product,1015088,19700954.44
+Stock Adjustment,Non-Product,2,0.0
+Stock Adjustment,Product,3391,0.0
+Zero Price,Non-Product,49,0.0
+Zero Price,Product,2582,0.0

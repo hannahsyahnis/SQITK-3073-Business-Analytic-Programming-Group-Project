@@ -1,0 +1,6 @@
+Measure,Before,After
+Rows,1067371,1044848
+Columns,9,19
+Missing description,4382,0
+Missing customer ID,243007,235287
+Exact repeated rows,34335,11812

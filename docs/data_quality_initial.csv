@@ -1,0 +1,15 @@
+Check,Count,Percentage of Rows
+Total rows,1067371,100.0
+Missing Description,4382,0.41
+Missing Customer ID,243007,22.77
+Exact duplicate rows (all worksheets combined),34335,3.22
+Exact duplicate rows (within the same worksheet),12133,1.14
+"Rows in overlapping period, sheet 1",22523,2.11
+"Rows in overlapping period, sheet 2",22523,2.11
+Cancellation rows (Invoice starts with C),19494,1.83
+Rows with Invoice starting with A,6,0.0
+Quantity <= 0,22950,2.15
+Negative Quantity but not a C invoice,3457,0.32
+Price = 0,6202,0.58
+Price < 0,5,0.0
+Rows with non-standard StockCode,6093,0.57

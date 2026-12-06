@@ -1,0 +1,10 @@
+Variable,Data Type,Description,Business Relevance,Missing Values,Unique Values
+Invoice,str,Invoice number; prefix C means cancellation,Counts orders and tracks cancellations,0,53628
+StockCode,str,Product or item code,Identifies products and non-product charges,0,5305
+Description,str,Product name or note,Supports product analysis,4382,5698
+Quantity,int64,Units per transaction line,Measures demand and returns,0,1057
+InvoiceDate,datetime64[us],Date and time of transaction,Supports trends and forecasting,0,47635
+Price,float64,Unit price in pounds sterling,Used to calculate revenue,0,2807
+Customer ID,float64,Customer identifier,Supports customer behaviour and retention,243007,5942
+Country,str,Customer country,Supports market analysis,0,43
+SourceSheet,str,Worksheet of origin (added by this script),Allows data to be traced to its source,0,2
