@@ -10,7 +10,7 @@ Holt damped trend), and presents the results in a 7-page Streamlit and Plotly da
 Exchange rates from the Frankfurter API support the international sales view.
 
 ## Requirements
-Python 3.11 or newer (tested on 3.15). Internet is needed for installing libraries and for Step 8.
+Python 3.11 or newer (tested on 3.15). Internet is needed for installing libraries and for Phase 8.
 
 ## How to run (Windows PowerShell)
 1. Download the dataset from https://archive.ics.uci.edu/dataset/502/online+retail+ii
@@ -59,3 +59,5 @@ Python 3.11 or newer (tested on 3.15). Internet is needed for installing librari
 ## Limitations
 December 2011 is incomplete (data ends 9 December). Only two years of history are available,
 so seasonal conclusions and forecasts are limited.
+git clone https://github.com/hannahsyahnis/SQITK-3073-Business-Analytic-Programming-Group-Project.git
+cd SQITK-3073-Business-Analytic-Programming-Group-Project
